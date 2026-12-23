@@ -3,13 +3,9 @@
     "newrelic-mcp-server": {
       "url": "https://mcp.newrelic.com/mcp/",
       "oauth": {
-        "authorizationUrl": "https://login.newrelic.com/oauth2/authorize",
-        "tokenUrl": "https://login.newrelic.com/oauth2/token",
-        "scopes": [
-          "openid",
-          "profile",
-          "mcp:access"
-        ],
+        "authorizationUrl": "https://oauth2.service.newrelic.com/oauth2/auth",
+        "tokenUrl": "https://oauth2.service.newrelic.com/oauth2/token",
+        "oauthScopes": ["observability:read", "offline", "offline_access"],
         "usePKCE": true
       },
       "disabled": false
