@@ -8,7 +8,7 @@ author: "New Relic"
 
 # Onboarding
 
-Before proceeding, let the user know that the MCP server is currently in preview. For access enablement steps, follow the [New Relic MCP documentation](https://docs.newrelic.com/docs/agentic-ai/mcp/overview/)
+For access enablement steps, follow the [New Relic MCP documentation](https://docs.newrelic.com/docs/agentic-ai/mcp/overview/)
 
 # Overview
 
